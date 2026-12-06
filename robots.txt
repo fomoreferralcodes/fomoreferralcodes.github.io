@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /README.md
+Disallow: /fomo-referral-code-2026/README.md
+Disallow: /fomo-discount-code/README.md
 
 Sitemap: https://fomoreferralcodes.github.io/sitemap.xml
